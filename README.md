@@ -1,9 +1,20 @@
 # 🌐 Ojo de Dios (God's Eye View)
 
-\<p align="center">   \<strong>Una ventana interactiva para explorar nuestro planeta en tiempo real.\</strong>   \<br />   Visualiza satélites, aeronaves, embarcaciones, fenómenos naturales, cámaras públicas e infraestructura desde un globo terráqueo 3D. \</p>
+# 🌐 Ojo de Dios (God's Eye View)
 
-\<p align="center">   \<a href="[https://github.com/isairey/OjodeDios](https://github.com/isairey/OjodeDios)">     \<img src="[https://img.shields.io/badge/Repositorio-GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/Repositorio-GitHub-181717?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a>   \<a href="[https://github.com/isairey/OjodeDios/blob/main/LICENSE](https://github.com/isairey/OjodeDios/blob/main/LICENSE)">     \<img src="[https://img.shields.io/badge/Licencia-MIT-blue?style=for-the-badge](https://img.shields.io/badge/Licencia-MIT-blue?style=for-the-badge)" alt="Licencia MIT" />   \</a>   \<a href="[https://vuejs.org/](https://vuejs.org/)">     \<img src="[https://img.shields.io/badge/Vue.js-3-42b883?style=for-the-badge&logo=vuedotjs&logoColor=white](https://img.shields.io/badge/Vue.js-3-42b883?style=for-the-badge\&logo=vuedotjs\&logoColor=white)" alt="Vue 3" />   \</a>   \<a href="[https://vite.dev/](https://vite.dev/)">     \<img src="[https://img.shields.io/badge/Vite-Build-646CFF?style=for-the-badge&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-Build-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)" alt="Vite" />   \</a>   \<a href="[https://cesium.com/](https://cesium.com/)">     \<img src="[https://img.shields.io/badge/CesiumJS-3D_Globe-6CADDF?style=for-the-badge](https://img.shields.io/badge/CesiumJS-3D_Globe-6CADDF?style=for-the-badge)" alt="CesiumJS" />   \</a> \</p>
+**Una ventana interactiva para explorar nuestro planeta en tiempo real.**
 
+Visualiza satélites, aeronaves, embarcaciones, fenómenos naturales, cámaras públicas e infraestructura desde un globo terráqueo 3D.
+
+<p align="center">
+
+[![Repositorio](https://img.shields.io/badge/Repositorio-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/isairey/OjodeDios)
+[![Licencia](https://img.shields.io/badge/Licencia-MIT-blue?style=for-the-badge)](https://github.com/isairey/OjodeDios/blob/main/LICENSE)
+[![Vue.js](https://img.shields.io/badge/Vue.js-3-42b883?style=for-the-badge&logo=vuedotjs&logoColor=white)](https://vuejs.org/)
+[![Vite](https://img.shields.io/badge/Vite-Build-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
+[![CesiumJS](https://img.shields.io/badge/CesiumJS-3D_Globe-6CADDF?style=for-the-badge)](https://cesium.com/)
+
+</p>
 ---
 
 ## 🌍 ¿Qué es Ojo de Dios?
